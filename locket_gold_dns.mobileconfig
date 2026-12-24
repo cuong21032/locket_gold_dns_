@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+ <key>PayloadContent</key>
+ <array>
+  <dict>
+   <key>DNSSettings</key>
+   <dict>
+    <key>DNSProtocol</key>
+    <string>TLS</string>
+    <key>ServerAddresses</key>
+    <array>
+     <string>45.90.28.73</string>
+     <string>45.90.30.73</string>
+    </array>
+    <key>ServerName</key>
+    <string>6bdaed.dns.nextdns.io</string>
+   </dict>
+   <key>PayloadDescription</key>
+   <string>dns chặn thu hồi locket gold vĩnh viễn @ChiCuong03</string>
+   <key>PayloadDisplayName</key>
+   <string>Locket Gold 💛</string>
+   <key>PayloadIdentifier</key>
+   <string>com.apple.dns.6bdaed</string>
+   <key>PayloadType</key>
+   <string>com.apple.dnsSettings.managed</string>
+   <key>PayloadUUID</key>
+   <string>6BDAED00-0000-4000-A000-000000000000</string>
+   <key>PayloadVersion</key>
+   <integer>1</integer>
+  </dict>
+ </array>
+ <key>PayloadDescription</key>
+ <string>dns chặn thu hồi locket gold vĩnh viễn @ChiCuong03</string>
+ <key>PayloadDisplayName</key>
+ <string>Locket Gold 💛</string>
+ <key>PayloadIdentifier</key>
+ <string>io.nextdns.6bdaed</string>
+ <key>PayloadOrganization</key>
+ <string>ChiCuong03</string>
+ <key>PayloadType</key>
+ <string>Configuration</string>
+ <key>PayloadUUID</key>
+ <string>6BDAED00-0000-4001-A000-000000000001</string>
+ <key>PayloadVersion</key>
+ <integer>1</integer>
+</dict>
+</plist>
